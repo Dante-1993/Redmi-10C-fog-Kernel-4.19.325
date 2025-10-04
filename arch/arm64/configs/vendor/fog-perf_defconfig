@@ -1,4 +1,4 @@
-CONFIG_LOCALVERSION="-dante"
+CONFIG_LOCALVERSION="-Dante"
 # === rystX changes ===
 # KernelSU
 CONFIG_KSU=y
@@ -845,10 +845,9 @@ CONFIG_CGROUP_MEMORY=y
 # CONFIG_CFS_BANDWIDTH is not set
 CONFIG_MEMCG_SWAP=y
 CONFIG_MEMCG_SWAP_ENABLED=y
-CONFIG_KVM=y
-CONFIG_KVM_ARM_HOST=y
-CONFIG_KVM_ARM_TIMER=y
-CONFIG_KVM_ARM_VGIC=y
+CONFIG_BINFMT_MISC=y
+CONFIG_CGROUP_HUGETLB=y
+
 # ================================
 # ====  NETHUNTER CHANGES!!!  ====
 # ================================

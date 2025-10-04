@@ -22,6 +22,10 @@ static int min_sched_tunable_scaling = SCHED_TUNABLESCALING_NONE;
 static int max_sched_tunable_scaling = SCHED_TUNABLESCALING_END-1;
            ^
 6 warnings generated.
+../fs/exec.c:2015:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
+                else
+                ^
+1 warning generated.
 ../techpack/display/msm/dsi/dsi_drm.c:360:12: warning: unused function 'dsi_bridge_get_panel_info' [-Wunused-function]
 static int dsi_bridge_get_panel_info(struct drm_bridge *bridge, char *buf)
            ^
@@ -32,10 +36,6 @@ static void prim_panel_off_delayed_work(struct work_struct *work)
 ../techpack/display/msm/dsi/dsi_panel.c:351:1: warning: unused label 'error_release_reset' [-Wunused-label]
 error_release_reset:
 ^~~~~~~~~~~~~~~~~~~~
-1 warning generated.
-../fs/exec.c:2015:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
-                else
-                ^
 1 warning generated.
 ../drivers/input/touchscreen/ft8006s_spi/focaltech_core.c:74:13: warning: unused variable 'g_regulator_status' [-Wunused-variable]
 static bool g_regulator_status;
