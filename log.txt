@@ -1,0 +1,54 @@
+In file included from ../drivers/block/zram/zram_drv.c:36:
+../drivers/block/zram/zram_drv.h:145:48: warning: declaration of 'struct zram_entry' will not be visible outside of this function [-Wvisibility]
+void zram_entry_free(struct zram *zram, struct zram_entry *entry);
+                                               ^
+1 warning generated.
+../kernel/sysctl.c:370:12: warning: unused variable 'min_sched_granularity_ns' [-Wunused-variable]
+static int min_sched_granularity_ns = 100000;           /* 100 usecs */
+           ^
+../kernel/sysctl.c:371:12: warning: unused variable 'max_sched_granularity_ns' [-Wunused-variable]
+static int max_sched_granularity_ns = NSEC_PER_SEC;     /* 1 second */
+           ^
+../kernel/sysctl.c:372:12: warning: unused variable 'min_wakeup_granularity_ns' [-Wunused-variable]
+static int min_wakeup_granularity_ns;                   /* 0 usecs */
+           ^
+../kernel/sysctl.c:373:12: warning: unused variable 'max_wakeup_granularity_ns' [-Wunused-variable]
+static int max_wakeup_granularity_ns = NSEC_PER_SEC;    /* 1 second */
+           ^
+../kernel/sysctl.c:375:12: warning: unused variable 'min_sched_tunable_scaling' [-Wunused-variable]
+static int min_sched_tunable_scaling = SCHED_TUNABLESCALING_NONE;
+           ^
+../kernel/sysctl.c:376:12: warning: unused variable 'max_sched_tunable_scaling' [-Wunused-variable]
+static int max_sched_tunable_scaling = SCHED_TUNABLESCALING_END-1;
+           ^
+6 warnings generated.
+../techpack/display/msm/dsi/dsi_drm.c:360:12: warning: unused function 'dsi_bridge_get_panel_info' [-Wunused-function]
+static int dsi_bridge_get_panel_info(struct drm_bridge *bridge, char *buf)
+           ^
+../techpack/display/msm/dsi/dsi_drm.c:510:13: warning: unused function 'prim_panel_off_delayed_work' [-Wunused-function]
+static void prim_panel_off_delayed_work(struct work_struct *work)
+            ^
+2 warnings generated.
+../techpack/display/msm/dsi/dsi_panel.c:351:1: warning: unused label 'error_release_reset' [-Wunused-label]
+error_release_reset:
+^~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+../fs/exec.c:2015:3: warning: add explicit braces to avoid dangling else [-Wdangling-else]
+                else
+                ^
+1 warning generated.
+../drivers/input/touchscreen/ft8006s_spi/focaltech_core.c:74:13: warning: unused variable 'g_regulator_status' [-Wunused-variable]
+static bool g_regulator_status;
+            ^
+1 warning generated.
+../drivers/net/wireless/ath/ath6kl/main.c:644:20: warning: equality comparison with extraneous parentheses [-Wparentheses-equality]
+        if ((vif->nw_type == INFRA_NETWORK)) {
+             ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+../drivers/net/wireless/ath/ath6kl/main.c:644:20: note: remove extraneous parentheses around the comparison to silence this warning
+        if ((vif->nw_type == INFRA_NETWORK)) {
+            ~             ^               ~
+../drivers/net/wireless/ath/ath6kl/main.c:644:20: note: use '=' to turn this equality comparison into an assignment
+        if ((vif->nw_type == INFRA_NETWORK)) {
+                          ^~
+                          =
+1 warning generated.
